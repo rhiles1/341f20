@@ -1,0 +1,20 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/mnt/c/Users/rhile/Desktop/341fall20/proj0/main.cpp
+iostream
+-
+queue.h
+/mnt/c/Users/rhile/Desktop/341fall20/proj0/queue.h
+
+/mnt/c/Users/rhile/Desktop/341fall20/proj0/queue.h
+iostream
+-
+exception
+-
+

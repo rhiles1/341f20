@@ -1,0 +1,1 @@
+/usr/bin/c++  -g   CMakeFiles/proj4Error.dir/main.cpp.o  -o proj4Error 

@@ -1,0 +1,34 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/mnt/c/Users/rhile/Desktop/341fall20/proj1/csr.cpp
+iomanip
+-
+csr.h
+/mnt/c/Users/rhile/Desktop/341fall20/proj1/csr.h
+
+/mnt/c/Users/rhile/Desktop/341fall20/proj1/csr.h
+iostream
+-
+stdexcept
+-
+
+/mnt/c/Users/rhile/Desktop/341fall20/proj1/csrlist.cpp
+csrlist.h
+/mnt/c/Users/rhile/Desktop/341fall20/proj1/csrlist.h
+
+/mnt/c/Users/rhile/Desktop/341fall20/proj1/csrlist.h
+csr.h
+/mnt/c/Users/rhile/Desktop/341fall20/proj1/csr.h
+
+/mnt/c/Users/rhile/Desktop/341fall20/proj1/main.cpp
+csr.cpp
+/mnt/c/Users/rhile/Desktop/341fall20/proj1/csr.cpp
+csrlist.cpp
+/mnt/c/Users/rhile/Desktop/341fall20/proj1/csrlist.cpp
+

@@ -1,0 +1,38 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/mnt/c/Users/rhile/Desktop/341fall20/proj4/car.h
+iostream
+-
+string
+-
+
+/mnt/c/Users/rhile/Desktop/341fall20/proj4/hash.h
+string
+-
+heap.h
+/mnt/c/Users/rhile/Desktop/341fall20/proj4/heap.h
+
+/mnt/c/Users/rhile/Desktop/341fall20/proj4/heap.h
+iostream
+-
+vector
+-
+exception
+-
+utility
+-
+
+/mnt/c/Users/rhile/Desktop/341fall20/proj4/main.cpp
+iostream
+-
+hash.h
+/mnt/c/Users/rhile/Desktop/341fall20/proj4/hash.h
+car.h
+/mnt/c/Users/rhile/Desktop/341fall20/proj4/car.h
+
